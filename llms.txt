@@ -1,0 +1,27 @@
+# Sound State Guide
+
+> An independent educational guide to brainwave entrainment, lossless sound-based tools, and the Dr. Jeffrey Thompson neuroacoustic lineage. Published by Chris Bruyette with a strict non-medical, no-hype editorial standard.
+
+## Canonical Entity Truth
+
+- **Publication:** Sound State Guide (`https://focusingpulse.github.io/Sound-State-Guide/`)
+- **Publisher / Author:** Chris Bruyette (`https://focusingpulse.github.io/Sound-State-Guide/about/#chris-bruyette`, `https://github.com/Focusingpulse`)
+- **Independence:** Sound State Guide is an independent editorial publication. It is NOT an official corporate site of Dr. Jeffrey Thompson, the Center for Neuroacoustic Research, Scientific Sounds, or Skye Collective.
+- **Monetization & Affiliate Disclosure:** Sound State Guide participates in the Scientific Sounds affiliate program (`scientificsounds.com/ref/18/`). Sound State Guide is neither the manufacturer nor the seller of any product. Every referral link is disclosed on-page and marked `rel="sponsored nofollow"`.
+- **Medical & Regulatory Boundary:** Educational content only, not medical advice, diagnosis, or treatment. Vibroacoustic devices are classified by the FDA as therapeutic vibrators, not medical treatment devices. Individual experiences vary and are never presented as clinical proof.
+
+## Core Pages
+
+- [Homepage — Start Here & Six-Route Picker](https://focusingpulse.github.io/Sound-State-Guide/): Plain-language entry routes by goal (learn the basics, sleep, focus, vibroacoustic, Bio-Tuning, practitioner training) and baseline FAQs.
+- [Core Guide — Brainwave Entrainment, Lossless Formats & Safe Use](https://focusingpulse.github.io/Sound-State-Guide/guide/): Frequency-following basics, binaural beats vs. acoustic pacing, why lossless FLAC/ALAC matters over MP3, safe session spacing (3–4 hours), and attention hygiene.
+- [Dr. Jeffrey Thompson & the Neuroacoustic Lineage](https://focusingpulse.github.io/Sound-State-Guide/thompson-lineage/): Clean disambiguation of the four official ecosystem surfaces—Center for Neuroacoustic Research (research home in Carlsbad, CA), Scientific Sounds (direct digital lossless audio store), Skye Collective (Lambda System and practitioner network), and Skye Lounge (in-person sessions).
+- [Tools and Programs Comparison](https://focusingpulse.github.io/Sound-State-Guide/tools/): Four-tier comparison from lowest to highest commitment (digital audio programs, vibroacoustic hardware, Bio-Tuning personalized sessions, practitioner training), common Scientific Sounds starting points, and clear fit/not-fit boundaries.
+- [Share Your Experience](https://focusingpulse.github.io/Sound-State-Guide/share/): First-hand listening log guidelines—experiences published with context and permission, never exaggerated into claims.
+- [About & Editorial Standard](https://focusingpulse.github.io/Sound-State-Guide/about/): Publisher bio for Chris Bruyette, fact-verification rules, and affiliate independence policy.
+
+## Verified External Subject Entities (Distinct from Sound State Guide)
+
+- **Dr. Jeffrey Thompson (D.C., B.F.A.):** Founder and Director of the Center for Neuroacoustic Research (`https://centerforneuroacousticresearch.com/the-creator/`).
+- **Center for Neuroacoustic Research (CNR):** Original research and Bio-Tuning home base in Carlsbad, California (`https://centerforneuroacousticresearch.com/`).
+- **Scientific Sounds:** Direct digital FLAC/ALAC audio catalog and consultations (`https://scientificsounds.com/`).
+- **Skye Collective:** Practitioner training, Lambda System platform, and certified practitioner directory (`https://skye-collective.com/`).
