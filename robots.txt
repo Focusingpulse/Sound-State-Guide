@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /lab/
+Disallow: /Sound-State-Guide/lab/
 
 Sitemap: https://focusingpulse.github.io/Sound-State-Guide/sitemap.xml

@@ -1,89 +1,85 @@
 # Sound State Guide
 
-A practical site about sound-based tools, brainwave entrainment, and the Dr. Jeffrey Thompson lineage.
+An independent educational site about sound-based tools, brainwave entrainment, and the Dr. Jeffrey Thompson neuroacoustic lineage.
 
 ## Pages
 
-- `/` — homepage
-- `/guide/` — core guide
-- `/thompson-lineage/` — lineage page
-- `/tools/` — tools and affiliate comparison
-- `/about/` — about page
+- `/` — homepage (six-route picker + baseline FAQ)
+- `/guide/` — core guide (entrainment basics, lossless FLAC/ALAC vs. MP3, safe pacing, FAQ)
+- `/thompson-lineage/` — lineage page (Dr. Jeffrey Thompson, CNR, Scientific Sounds, Skye Collective, Skye Lounge)
+- `/tools/` — tools and affiliate comparison (four tiers, verified starting points, disclosure, FAQ)
+- `/share/` — first-hand experience log & submission guidelines
+- `/about/` — publisher bio (Chris Bruyette), editorial verification standard, and affiliate independence policy
+- `/llms.txt` — machine-readable entity summary and page index for AI crawlers
 
 ## Design direction
 
 - calm, grounded, human tone
-- subtle motion and reverse parallax accents
+- subtle motion, brass fog bottom band on homepage, shared `.fog-lid` echo on inner pages
 - emphasis on responsibility, clarity, and self-control
-- warm neutral palette with soft blue-gray and muted green accents
-- simple navigation and readable layout
+- warm neutral palette with soft blue-gray, muted green, and brass accents
+- simple navigation, visible prose links, responsive tables, and zero-JS `<details>` accordions
 
 ## Deployment
 
-GitHub Pages is configured to deploy from a branch.
+GitHub Pages is configured to deploy from `main`.
 
-## Schema model
+## Entity Register & Node Mapping (Veracity Architecture)
 
-The `Organization` and `Person` entities are **defined once on the homepage** and referenced by `@id` from every other page. Each page also carries a **short local block with the same `@id`**, because Google resolves structured data page by page, and a bare `@id` reference with no local definition gives that page nothing.
+Base IRI: `https://focusingpulse.github.io/Sound-State-Guide/`
 
-Canonical `@id`s (permanent, pick them once):
-- `.../#organization` — Sound State Guide
-- `.../#person` — the person behind the site
+### Owned Entities (Global Core defined on Homepage `/`)
 
-| Page | Nodes |
-|---|---|
-| Homepage | WebSite, Organization *(canonical)*, WebPage, Person *(canonical)* |
-| Guide | WebPage, Article, Organization (short), Person (short) |
-| Thompson lineage | WebPage, Article, Person (Dr. Thompson, a subject), Organization (Center for Neuroacoustic Research) |
-| Tools | WebPage, ItemList, Organization (short), Person (short) |
-| About | WebPage, AboutPage, Organization (short), Person (short) |
+| Entity | `@type` | Permanent `@id` | Fact Owner / Role |
+|---|---|---|---|
+| Website | `WebSite` | `.../#website` | `publisher` → `/#organization` |
+| Publication | `Organization` | `.../#organization` | Independent publisher (**Sound State Guide**); `founder` → `/#person` |
+| Publisher / Author | `Person` | `.../#person` | **Chris Bruyette**; `url` → `/about/#chris-bruyette`; `sameAs` → `https://github.com/Focusingpulse` |
 
-**Known gap — `sameAs` is not set.** The site declares no social profiles anywhere, so there is no honest value for it. Add `sameAs` to the Person and Organization blocks once real profiles exist (an author page on this site, a YouTube channel, or a LinkedIn profile). Do not invent or borrow them.
+### Verified External Subject Entities (Zero Ownership Claimed)
 
-**Domain caveat.** Every `@id` is currently anchored to `focusingpulse.github.io/Sound-State-Guide/`, which is a platform domain, not one we own. `@id`s are permanent, so settle the domain before this markup is treated as final, or every reference has to be rewritten at once.
+| Entity | `@type` | Permanent `@id` | Official Anchor (`url` / `sameAs`) |
+|---|---|---|---|
+| Dr. Jeffrey Thompson | `Person` | `.../thompson-lineage/#person-dr-jeffrey-thompson` | `centerforneuroacousticresearch.com/the-creator/`, `scientificsounds.com/about-us/` |
+| Center for Neuroacoustic Research | `Organization` | `.../thompson-lineage/#organization-cnr` | `https://centerforneuroacousticresearch.com/` |
+| Scientific Sounds | `Organization` | `.../thompson-lineage/#organization-scientific-sounds` | `https://scientificsounds.com/` |
+| Skye Collective | `Organization` | `.../thompson-lineage/#organization-skye-collective` | `https://skye-collective.com/` |
 
-## Structure
+### Page-to-Node Ownership Map
 
-```text
-Sound-State-Guide/
-├── index.html
-├── guide/
-│   └── index.html
-├── thompson-lineage/
-│   └── index.html
-├── tools/
-│   └── index.html
-├── about/
-│   └── index.html
-├── assets/
-│   ├── css/
-│   │   └── styles.css
-│   ├── img/
-│   └── js/
-└── robots.txt
-```
+| Page URL | Page Node (`@type` + `@id`) | `mainEntity` | Secondary Linked Nodes |
+|---|---|---|---|
+| `/` | `WebPage` (`/#webpage`) | `/#organization` | `WebSite`, `Organization` (core), `Person` (core), `FAQPage` (`/#faq`) |
+| `/guide/` | `WebPage` (`/guide/#webpage`) | `/guide/#article` | `Article`, `FAQPage` (`/guide/#faq`), minimal refs + `mentions` Dr. Thompson & CNR |
+| `/thompson-lineage/` | `WebPage` (`/thompson-lineage/#webpage`) | `/thompson-lineage/#article` | `Article`, `FAQPage`, connected external subject nodes (Dr. Thompson, CNR, Scientific Sounds, Skye Collective) |
+| `/tools/` | `CollectionPage` (`/tools/#webpage`) | `/tools/#itemlist` | `ItemList` (on-page `#anchors` only—never affiliate URLs), `FAQPage`, `mentions` Scientific Sounds & Skye Collective |
+| `/share/` | `WebPage` (`/share/#webpage`) | `/#organization` (`about`) | Minimal refs for `WebSite`, `Organization`, `Person` |
+| `/about/` | `AboutPage` (`/about/#webpage`) | `/#organization` | Single `AboutPage` node (no duplicate `WebPage`), `about` → `/#person` |
+
+### Rules & Caveats
+
+- **Affiliate link hygiene:** Every Scientific Sounds referral link (`https://scientificsounds.com/ref/18/` and `https://scientificsounds.com/sound-store/ref/18/`) carries `target="_blank" rel="sponsored nofollow noopener"` and clear adjacent disclosure. Affiliate URLs are never placed inside JSON-LD.
+- **Ring 3 (`sameAs`) expansion:** `Person.sameAs` currently links to `https://github.com/Focusingpulse`. Update that GitHub profile's Name, Bio, and Website URL (`https://focusingpulse.github.io/Sound-State-Guide/`) to close the bidirectional loop. Add additional `sameAs` URLs (YouTube, LinkedIn, Substack, etc.) only once those public profiles exist and link back here.
+- **Domain `@id` caveat:** Every `@id` is anchored to `focusingpulse.github.io/Sound-State-Guide/`. `@id`s are permanent—when migrating to an owned custom domain later, treat this register as a migration ledger and update every `@id`, canonical tag, `sitemap.xml`, and `llms.txt` in one atomic commit.
+- **Dedicated inbox for `/share/`:** Once a dedicated Sound State Guide email is created, uncomment the FormSubmit form in `share/index.html`, insert the inbox address, submit once to verify, and add the inbox to `about/index.html`.
 
 ## Paths — read before adding a link or an asset
 
-**Every path in this site is relative, and it has to stay that way.**
-
-It was not always. Every link and asset was written root-absolute (`/guide/`, `/assets/css/styles.css`)
-while the site is served from the `/Sound-State-Guide/` subpath, so the stylesheet and all four nav
-targets returned **404 on the live site** and the homepage rendered as unstyled HTML. Fixed 2026-10-12.
-
-The rule that follows:
+**Every internal path in this site is relative, and it has to stay that way.**
 
 - On the homepage, paths are bare: `assets/css/styles.css`, `guide/`
 - On a subpage, they go up one: `../assets/css/styles.css`, `../guide/`, `../about/`
-- Never write a leading `/`. It works nowhere this site is hosted, and it will still be wrong on a
-  custom domain unless the site sits at the root.
+- Never write a leading `/` in `href` or `src`.
 
-Check with `grep -rohE '(href|src)="/[^"]*"' --include=*.html .` — it should return nothing.
+Check with:
+```bash
+grep -rohE '(href|src)="/[^"]*"' --include='*.html' .
+```
+It must return nothing.
 
 ## Notes
 
-- This site is educational, not medical.
-- Keep claims cautious and human.
-- Keep schema aligned with visible content.
-- Keep the Thompson and Skye surfaces distinct.
-- **Content rule, stated by Chris 2026-10-12: no claims. First-hand experience only.** The site shares what has actually been experienced; it does not promise outcomes.
+- Educational only, never medical advice or clinical claims.
+- Keep schema 100% aligned with visible on-page content.
+- Keep the Thompson, CNR, Scientific Sounds, and Skye Collective surfaces distinct from Sound State Guide.
+- **Content rule (Chris, 2026-10-12): no claims. First-hand experience only.** Share what is verified or actually experienced; never promise outcomes.

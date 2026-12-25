@@ -3,33 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About | Sound State Guide</title>
-  <meta name="description" content="About Sound State Guide and its practical, humanized approach to sound-based tools and the Dr. Jeffrey Thompson lineage." />
+  <title>About &amp; Editorial Standard | Sound State Guide</title>
+  <meta name="description" content="About Sound State Guide, publisher Chris Bruyette, our verification standard, affiliate independence policy, and non-medical boundaries." />
+  <link rel="canonical" href="https://focusingpulse.github.io/Sound-State-Guide/about/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sound State Guide" />
+  <meta property="og:title" content="About &amp; Editorial Standard | Sound State Guide" />
+  <meta property="og:description" content="Who runs Sound State Guide, how we verify facts about the Dr. Jeffrey Thompson ecosystem, and how we handle referral links honestly." />
+  <meta property="og:url" content="https://focusingpulse.github.io/Sound-State-Guide/about/" />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
-        "@id": "https://focusingpulse.github.io/Sound-State-Guide/about/#webpage",
-        "url": "https://focusingpulse.github.io/Sound-State-Guide/about/",
-        "name": "About",
-        "description": "About Sound State Guide and its practical, humanized approach to sound-based tools and the Dr. Jeffrey Thompson lineage.",
-        "isPartOf": {
-          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#website"
-        }
-      },
-      {
-        "@type": "AboutPage",
-        "@id": "https://focusingpulse.github.io/Sound-State-Guide/about/#aboutpage",
-        "name": "About Sound State Guide",
-        "description": "About Sound State Guide and its editorial stance.",
-        "mainEntity": {
+        "@type": "WebSite",
+        "@id": "https://focusingpulse.github.io/Sound-State-Guide/#website",
+        "url": "https://focusingpulse.github.io/Sound-State-Guide/",
+        "name": "Sound State Guide",
+        "publisher": {
           "@id": "https://focusingpulse.github.io/Sound-State-Guide/#organization"
-        },
-        "author": {
-          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#person"
         }
       },
       {
@@ -37,14 +31,6 @@
         "@id": "https://focusingpulse.github.io/Sound-State-Guide/#organization",
         "name": "Sound State Guide",
         "url": "https://focusingpulse.github.io/Sound-State-Guide/",
-        "knowsAbout": [
-          "Brainwave entrainment",
-          "Sound therapy",
-          "Neuroacoustics",
-          "Vibroacoustic therapy",
-          "Binaural beats",
-          "Sound-based wellness tools"
-        ],
         "founder": {
           "@id": "https://focusingpulse.github.io/Sound-State-Guide/#person"
         }
@@ -53,133 +39,41 @@
         "@type": "Person",
         "@id": "https://focusingpulse.github.io/Sound-State-Guide/#person",
         "name": "Chris Bruyette",
+        "url": "https://focusingpulse.github.io/Sound-State-Guide/about/#chris-bruyette",
+        "description": "Independent writer and publisher behind Sound State Guide. Not a clinician, researcher, or representative of Dr. Jeffrey Thompson's organizations.",
         "worksFor": {
           "@id": "https://focusingpulse.github.io/Sound-State-Guide/#organization"
         },
-        "knowsAbout": [
-          "Brainwave entrainment",
-          "Sound therapy",
-          "Neuroacoustics",
-          "Vibroacoustic therapy"
+        "sameAs": [
+          "https://github.com/Focusingpulse"
         ]
+      },
+      {
+        "@type": "AboutPage",
+        "@id": "https://focusingpulse.github.io/Sound-State-Guide/about/#webpage",
+        "url": "https://focusingpulse.github.io/Sound-State-Guide/about/",
+        "name": "About Sound State Guide",
+        "description": "About Sound State Guide, publisher Chris Bruyette, our verification standard, and our editorial independence.",
+        "inLanguage": "en",
+        "dateModified": "2026-12-24",
+        "isPartOf": {
+          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#website"
+        },
+        "mainEntity": {
+          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#organization"
+        },
+        "about": {
+          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#person"
+        },
+        "author": {
+          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#person"
+        },
+        "publisher": {
+          "@id": "https://focusingpulse.github.io/Sound-State-Guide/#organization"
+        }
       }
     ]
   }</script>
-  <style>
-    /* ==== brass fog system ==============================================
-       Two elements. Homepage opens in the fog and resolves into the site.
-       A line pinned to the bottom of the window crystallizes as you read
-       and carries the tagline. Inner pages carry only a thin echo.
-       Everything animates opacity and transform only. No filter animates.
-       ================================================================== */
-    :root {
-      --brass: #D9A45B;
-      --brass-hi: #F2EDE3;
-      --brass-mid: #8A979D;
-      --brass-bg: #232A2E;
-      --band-h: clamp(96px, 10vw, 122px);
-    }
-
-    /* ---- the opening ---- */
-    .fogtrack { position: relative; height: 150vh; }
-    .fogstage { position: sticky; top: 0; height: 100vh; overflow: hidden; background: #232A2E; }
-    .fog-bg { position: absolute; inset: 0; }
-    .fog-bg-dark { background: linear-gradient(180deg, #20272B 0%, #232A2E 55%, #1C2226 100%); }
-    .fog-bg-cream { background: #f6f4ef; opacity: 0; }
-    .fog-layer {
-      position: absolute; left: 0; width: 118%; margin-left: -9%;
-      top: 50%; height: auto; transform: translateY(-50%);
-      display: block; pointer-events: none;
-    }
-    .fog-haze {
-      position: absolute; inset: -10%;
-      background:
-        radial-gradient(44% 62% at 10% 40%, rgba(242,237,227,0.34), transparent 70%),
-        radial-gradient(38% 54% at 30% 28%, rgba(242,237,227,0.28), transparent 72%),
-        radial-gradient(46% 66% at 4% 72%, rgba(242,237,227,0.24), transparent 74%),
-        radial-gradient(34% 46% at 48% 58%, rgba(242,237,227,0.16), transparent 76%);
-      filter: blur(34px); pointer-events: none;
-    }
-    .fog-cue {
-      position: absolute; left: 0; right: 0; bottom: 2.6rem; text-align: center;
-      font-family: ui-monospace, monospace; font-size: 0.68rem;
-      letter-spacing: 0.26em; text-transform: uppercase;
-      color: rgba(138,151,157,0.85); pointer-events: none;
-    }
-
-    /* ---- the bottom line ---- */
-    body { padding-bottom: var(--band-h); }
-    .fogband {
-      position: fixed; left: 0; right: 0; bottom: 0; height: var(--band-h);
-      z-index: 40; overflow: hidden; background: var(--brass-bg); pointer-events: none;
-    }
-    .fogband .bl {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; object-position: center center; display: block;
-    }
-    .fogband .bhaze {
-      position: absolute; inset: -20% -10%;
-      background:
-        radial-gradient(42% 90% at 8% 60%, rgba(242,237,227,0.34), transparent 70%),
-        radial-gradient(36% 80% at 26% 40%, rgba(242,237,227,0.26), transparent 72%),
-        radial-gradient(44% 96% at 2% 30%, rgba(242,237,227,0.22), transparent 74%),
-        radial-gradient(30% 70% at 44% 55%, rgba(242,237,227,0.14), transparent 76%);
-      filter: blur(22px); pointer-events: none;
-    }
-    /* a hairline, not a cream fade: the band sits over both the dark opening
-       and the cream page, so a page-coloured fade reads as a light bar at the
-       top of the home page */
-    .fogband .bedge {
-      position: absolute; left: 0; right: 0; top: 0; height: 1px;
-      background: linear-gradient(90deg,
-        rgba(217,164,91,0) 0%, rgba(217,164,91,0.45) 22%,
-        rgba(217,164,91,0.45) 78%, rgba(217,164,91,0) 100%);
-      pointer-events: none;
-    }
-    .fogband .btag { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; }
-    .fogband .btag strong {
-      display: block; font-size: clamp(0.95rem, 1.5vw, 1.35rem); font-weight: 800;
-      color: var(--brass-hi); text-shadow: 0 2px 14px rgba(35,42,46,0.85);
-    }
-    .fogband .btag span {
-      display: block; margin-top: 0.25rem;
-      font-family: ui-monospace, monospace; font-size: 0.66rem;
-      letter-spacing: 0.2em; text-transform: uppercase; color: rgba(148,161,167,0.95);
-    }
-
-    /* ---- the echo on inner pages ---- */
-    .fog-lid {
-      position: relative; height: clamp(112px, 15vw, 216px); overflow: hidden;
-      background: linear-gradient(180deg, #20272B 0%, #232A2E 70%, #232A2E 100%);
-    }
-    .fog-lid img {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; object-position: center center; display: block;
-    }
-    .fog-lid .lid-signal { animation: lidResolve 1.7s cubic-bezier(.22,.7,.3,1) both; }
-    @keyframes lidResolve {
-      from { opacity: 0.10; transform: translateY(12px); }
-      to   { opacity: 1;    transform: none; }
-    }
-    .fog-lid::after {
-      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 54px;
-      background: linear-gradient(180deg, rgba(246,244,239,0) 0%, rgba(246,244,239,0.92) 100%);
-      pointer-events: none;
-    }
-
-    @media (max-width: 700px) {
-      .fogtrack { height: 118vh; }
-      .fog-layer { width: 260%; margin-left: -80%; }
-      .fogband .bl { object-position: center 40%; }
-      .fogband .btag strong { font-size: 0.92rem; }
-      .fogband .btag span { font-size: 0.58rem; letter-spacing: 0.14em; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .fogtrack { height: auto; }
-      .fogstage { position: relative; height: 70vh; }
-      .fog-lid .lid-signal { animation: none; opacity: 1; }
-    }
-  </style>
 </head>
 <body>
   <header class="site-header">
@@ -190,7 +84,7 @@
         <a href="../thompson-lineage/">Thompson Lineage</a>
         <a href="../tools/">Tools</a>
         <a href="../share/">Share yours</a>
-        <a href="../about/">About</a>
+        <a href="../about/" aria-current="page">About</a>
       </nav>
     </div>
   </header>
@@ -203,71 +97,75 @@
     <div class="container prose">
       <p class="eyebrow">About</p>
       <h1>About Sound State Guide</h1>
-      <p>Sound State Guide is a practical site about sound-based tools, brainwave entrainment, and the Dr. Jeffrey Thompson lineage.</p>
-      <p>We’re here to make the topic easier to understand without turning it into hype.</p>
-      <p>A lot of content in this space is either too technical, too mystical, or too salesy. We want to do something simpler: explain what these tools are, how people use them, and what a reasonable person should expect.</p>
+      <p>Sound State Guide is an independent educational site about sound-based tools, brainwave entrainment, and the Dr. Jeffrey Thompson lineage.</p>
+      <p>A lot of writing in this space is either impenetrable academic jargon, vague mysticism, or aggressive affiliate copy repeating whatever a sales page says. This site exists to do something simpler: explain what these tools are, trace where they came from, and give a reasonable person enough clarity to decide for themselves.</p>
 
-      <h2>Who runs this site</h2>
-      <p>Sound State Guide is written and maintained by Chris Bruyette. He is not a clinician, a researcher, or a representative of Dr. Jeffrey Thompson's organization, and nothing here should be read as if he were.</p>
-      <p>He keeps this site because the choice in this space is usually between unreadable and unbelievable, and because there should be somewhere that says plainly what is known, what is uncertain, and what is simply marketing.</p>
+      <h2 id="chris-bruyette">Who runs this site</h2>
+      <div class="author-card">
+        <h3>Chris Bruyette</h3>
+        <p class="author-role">Founder, Writer &amp; Publisher &mdash; Sound State Guide</p>
+        <p>Sound State Guide is written, researched, and maintained independently by Chris Bruyette. He is not a clinician, a neuroscientist, or an official representative of Dr. Jeffrey Thompson, the Center for Neuroacoustic Research, Scientific Sounds, or Skye Collective, and nothing on this site should be read as if he were.</p>
+        <p>He builds and maintains this guide in public because anyone curious about neuroacoustic tools deserves one calm reference that states plainly what is verified, what is uncertain, and what is just marketing.</p>
+        <p>Public publisher profile: <a href="https://github.com/Focusingpulse" target="_blank" rel="me noopener">github.com/Focusingpulse</a></p>
+      </div>
 
-      <h2>What we believe</h2>
+      <h2>Our editorial &amp; verification standard</h2>
+      <p>Every page on Sound State Guide follows four simple rules:</p>
       <ul>
-        <li>clear</li>
-        <li>honest</li>
-        <li>practical</li>
-        <li>human</li>
-        <li>useful</li>
+        <li><strong>Source separation:</strong> We verify product formats, credentials, and organization roles directly against primary official sources (Center for Neuroacoustic Research, Scientific Sounds, and Skye Collective) and keep those entities distinct from our own site.</li>
+        <li><strong>Experience over claims:</strong> We do not promise outcomes, invent testimonials, or turn a single person's reaction into proof.</li>
+        <li><strong>Honest fit and not-fit boundaries:</strong> When a low-cost digital track makes more sense than expensive hardware—or when a tool is not right for someone—we say so plainly.</li>
+        <li><strong>Strict non-medical boundary:</strong> Nothing here is medical advice, diagnosis, or treatment, and we never present sound tools as substitutes for licensed care.</li>
       </ul>
-      <p>We believe people deserve a plain-language explanation before they decide whether a sound-based tool is worth their time or money.</p>
-      <p>We also believe the strongest claims should be reserved for the strongest evidence.</p>
 
-      <h2>What this site is for</h2>
-      <p>Sound State Guide is here to help people understand brainwave entrainment, learn the basic terms, compare sound-based tools, see how the Dr. Jeffrey Thompson lineage fits together, and make a choice based on clarity, not pressure.</p>
-      <p>If you’re new, this site should give you a calm place to start. If you already know the basics, it should help you compare the options without getting lost.</p>
+      <h2>How affiliate links work here</h2>
+      <p>Sound State Guide participates in the Scientific Sounds affiliate program. When a link on this site sends you to Scientific Sounds using our referral link, we may earn a commission on a qualifying purchase at no extra cost to you.</p>
+      <p>Every affiliate link is clearly disclosed on the page and tagged with <code>rel="sponsored nofollow"</code>. Sound State Guide is neither the manufacturer nor the seller of any product. Commissions never buy a recommendation, and they never override our baseline advice to start small.</p>
 
       <h2>What this site is not</h2>
       <ul>
-        <li>medical promises</li>
-        <li>miracle claims</li>
-        <li>one-size-fits-all sales language</li>
-        <li>a cult of personality</li>
-        <li>a replacement for medical care</li>
+        <li>medical promises or clinical guidance</li>
+        <li>miracle claims or urgency-driven sales copy</li>
+        <li>an official website of Dr. Jeffrey Thompson or his organizations</li>
+        <li>a cult of personality around any single method</li>
       </ul>
-      <p>We respect the topic too much to dress it up.</p>
 
-      <h2>Our editorial stance</h2>
-      <p>We try to keep every page readable, grounded, easy to follow, free of unnecessary jargon, careful about evidence, and honest about limits.</p>
-      <p>If something is mixed, we say it is mixed. If something is uncertain, we say it is uncertain. If something seems useful but limited, we say that too.</p>
-      <p>That is the standard.</p>
+      <h2>What this site adds: manual shift over passive drift</h2>
+      <p>Beyond untangling the product ecosystem, this site is built around a straightforward principle: sound should support your attention, not steal it.</p>
+      <p>The point of testing these tools is to build the awareness to move between states deliberately—learning your gears, noticing what actually helps, and keeping your hand on the wheel.</p>
 
-      <h2>Who this is for</h2>
-      <p>Sound State Guide is for people who want to understand sound-based wellness without the fluff, learn how the tools fit together, compare products before buying, start simple, and make sense of the Thompson ecosystem.</p>
-      <p>This site is meant to be a guide, not a sales pitch.</p>
+      <h2>Where to go next</h2>
+      <p>If you are just getting started, read the <a href="../guide/">Core Guide</a> first, check the <a href="../thompson-lineage/">Thompson Lineage</a> to see how the four official surfaces separate, and use <a href="../tools/">Tools and Programs</a> to compare options by goal.</p>
 
-      <h2>How we handle recommendations</h2>
-      <p>If we recommend a tool or program, it will be because we think it fits a real goal.</p>
-      <p>That means we will look at what the tool is for, how it is used, whether it is beginner-friendly, whether it seems overcomplicated, and whether it matches the reader’s needs.</p>
-      <p>We want the recommendation to make sense, not just sound good.</p>
-
-      <h2>A note on the lineage</h2>
-      <p>A large part of this space traces back to Dr. Jeffrey Thompson and the Center for Neuroacoustic Research.</p>
-      <p>That lineage matters because it helps separate direct source material, later product layers, community or training layers, what is well established, and what is still evolving.</p>
-      <p>We think that context helps readers make better decisions.</p>
-
-      <h2>What this site adds</h2>
-      <p>Beyond explanation, this site also tries to help people learn how to shift on purpose. That means a manual-shift mindset, not passive drift.</p>
-      <p>Sound should support attention, not steal it. The goal is to build the kind of mental control that lets you move in and out of state deliberately.</p>
-      <p>That is why cognitive security matters here: keep your hand on the wheel, learn your gears, and use tools that help you stay the chooser.</p>
-
-      <h2>If you’re just getting started</h2>
-      <p>Start with the guide. If you want the background, read the Thompson lineage page next. If you want to compare tools, go to the tools page.</p>
-      <p>That gives you a clean path through the site without having to guess where to begin.</p>
-
-      <h2>Contact / future note</h2>
-      <p>As this site grows, we’ll add more practical pages, comparison notes, and reader-friendly guides.</p>
-      <p>For now, the goal is simple: help you understand the space well enough to choose wisely.</p>
+      <h2>Contact &amp; updates</h2>
+      <p>We are currently setting up a dedicated project inbox for reader notes, corrections, and <a href="../share/">first-hand experience submissions</a> so private personal addresses stay off the public web. Once that inbox is live, it will be listed directly here and wired into the Share page.</p>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Sound State Guide</p>
+          <p>An independent educational guide to sound-based tools, brainwave entrainment, and the Dr. Jeffrey Thompson lineage. Published by <a href="#chris-bruyette">Chris Bruyette</a>.</p>
+        </div>
+        <div>
+          <p class="footer-title">Explore</p>
+          <ul>
+            <li><a href="../guide/">Core guide</a></li>
+            <li><a href="../thompson-lineage/">Thompson lineage</a></li>
+            <li><a href="../tools/">Tools &amp; comparison</a></li>
+            <li><a href="../share/">Share your experience</a></li>
+            <li><a href="../about/">About &amp; editorial stance</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Principle</p>
+          <p>Clarity first. Learn the gears. Keep your hand on the wheel.</p>
+        </div>
+      </div>
+      <p class="footer-meta">Educational information only, not medical advice. Sound State Guide is an independent site and earns a commission on qualifying Scientific Sounds referral purchases at no extra cost to you.</p>
+    </div>
+  </footer>
 </body>
 </html>
